@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="sq" prefix="og: https://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tara Grill - Menyja Online</title>
+    
+    <!-- Meta Tags për Social Media Sharing -->
+    <meta property="og:title" content="Tara Grill Gjakovë - Menyja Online">
+    <meta property="og:description" content="Shijoni gatimet tradicionale të cilësisë më të lartë. Porosit online nga tavolina juaj në Tara Grill Gjakovë!">
+    <meta property="og:image" content="https://i.ibb.co/jk6CNc9y/191f618c-4769-4280-b45b-fbab5740cde7.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://taragrill.github.io/Tara">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tara Grill Gjakovë">
+    <meta property="og:locale" content="sq_AL">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tara Grill Gjakovë - Menyja Online">
+    <meta name="twitter:description" content="Shijoni gatimet tradicionale të cilësisë më të lartë. Porosit online nga tavolina juaj!">
+    <meta name="twitter:image" content="https://i.ibb.co/jk6CNc9y/191f618c-4769-4280-b45b-fbab5740cde7.jpg">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="description" content="Menyja online e Tara Grill Gjakovë. Shijoni gatimet tradicionale të cilësisë më të lartë dhe porosit direkt nga tavolina juaj!">
+    <meta name="keywords" content="Tara Grill, Gjakovë, restorant, grill, ushqim tradicional, porosi online, menuja">
+    <meta name="author" content="Tara Grill Gjakovë">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://i.ibb.co/jk6CNc9y/191f618c-4769-4280-b45b-fbab5740cde7.jpg" type="image/jpeg">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    
+    <!-- QR Code Styling -->
+    <style>
+        /* ===== VARIABLA CSS ===== */
+        :root {
+            --primary: #c62828;
+            --primary-dark: #8e0000;
+            --secondary: #ff8f00;
+            --dark: #212121;
+            --light: #f5f5f5;
+            --success: #4caf50;
+            --warning: #ff9800;
+            --shadow: 0 4px 15px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            -webkit-text-size-adjust: 100%;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.5;
+            color: var(--dark);
+            background: linear-gradient(135deg, #f9f9f9 0%, #ffffff 100%);
+            min-height: 100vh;
+            padding-top: env(safe-area-inset-top);
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+        
+        /* ===== MOBILE OPTIMIZED LAYOUT ===== */
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 15px;
+        }
+        
+        section {
+            padding: 40px 0;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--secondary);
+            border-radius: 2px;
+        }
+        
+        /* ===== HEADER (FIXED FOR MOBILE) ===== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            z-index: 1000;
+            padding: 10px 0;
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .mobile-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 15px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-right: 10px;
+        }
+        
+        .logo-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--dark);
+        }
+        
+        .logo-text span {
+            color: var(--primary);
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .cart-btn, .phone-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .cart-btn {
+            background: var(--primary);
+        }
+        
+        .phone-btn {
+            background: var(--success);
+        }
+        
+        .cart-btn:hover, .phone-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: var(--secondary);
+            color: white;
+            font-size: 0.7rem;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        /* ===== MAIN CONTENT (WITH PADDING FOR FIXED HEADER) ===== */
+        .main-content {
+            padding-top: 80px;
+            padding-bottom: 100px;
+        }
+        
+        /* ===== QUICK ACTION BUTTONS ===== */
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .quick-btn {
+            background: white;
+            border: none;
+            border-radius: 15px;
+            padding: 20px 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        
+        .quick-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .quick-btn i {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+        
+        .quick-btn span {
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        
+        /* ===== MENU CATEGORIES ===== */
+        .category-tabs {
+            display: flex;
+            overflow-x: auto;
+            gap: 10px;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            scrollbar-width: none;
+        }
+        
+        .category-tabs::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .category-tab {
+            flex: 0 0 auto;
+            padding: 12px 25px;
+            background: white;
+            border: 2px solid #eee;
+            border-radius: 50px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+        
+        .category-tab.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        
+        /* ===== MENU ITEMS (OPTIMIZED FOR MOBILE) ===== */
+        .menu-items {
+            display: grid;
+            gap: 20px;
+        }
+        
+        .menu-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .menu-item-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        
+        .menu-item-content {
+            padding: 20px;
+        }
+        
+        .menu-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        
+        .menu-item-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--dark);
+            flex: 1;
+        }
+        
+        .menu-item-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-left: 10px;
+        }
+        
+        .menu-item-desc {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        
+        .menu-item-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .menu-item-weight {
+            font-size: 0.8rem;
+            color: var(--secondary);
+            font-weight: 600;
+            background: #fff8e1;
+            padding: 5px 10px;
+            border-radius: 20px;
+        }
+        
+        .add-to-cart {
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 20px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .add-to-cart:hover {
+            background: var(--primary-dark);
+        }
+        
+        /* ===== KG OFFERS SECTION ===== */
+        .kg-offers {
+            background: linear-gradient(135deg, #fff8e1 0%, #fff3cd 100%);
+            border-radius: 20px;
+            padding: 25px;
+            margin-top: 30px;
+        }
+        
+        .kg-offers h2 {
+            color: var(--dark);
+        }
+        
+        .kg-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+        }
+        
+        .kg-item {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .kg-item i {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .kg-item h3 {
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+        
+        /* ===== CART MODAL (BOTTOM SHEET FOR MOBILE) ===== */
+        .cart-modal {
+            position: fixed;
+            bottom: -100%;
+            left: 0;
+            width: 100%;
+            background: white;
+            border-radius: 20px 20px 0 0;
+            box-shadow: 0 -5px 30px rgba(0,0,0,0.2);
+            z-index: 1001;
+            transition: var(--transition);
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        
+        .cart-modal.active {
+            bottom: 0;
+        }
+        
+        .cart-header {
+            padding: 20px;
+            border-bottom: 2px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            background: white;
+            z-index: 1;
+        }
+        
+        .cart-header h3 {
+            margin: 0;
+            font-size: 1.5rem;
+        }
+        
+        .close-cart {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--dark);
+            cursor: pointer;
+        }
+        
+        .cart-items {
+            padding: 20px;
+        }
+        
+        .cart-item {
+            display: flex;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .cart-item-img {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-right: 15px;
+        }
+        
+        .cart-item-details {
+            flex: 1;
+        }
+        
+        .cart-item-title {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .cart-item-price {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        .cart-item-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .quantity-control {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .quantity-btn {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #f5f5f5;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        .remove-item {
+            background: none;
+            border: none;
+            color: #ff4444;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+        
+        .cart-total {
+            padding: 20px;
+            border-top: 2px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.3rem;
+            font-weight: 700;
+            background: #f9f9f9;
+        }
+        
+        .cart-actions {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .cart-action-btn {
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .checkout-btn {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .clear-btn {
+            background: #f5f5f5;
+            color: var(--dark);
+        }
+        
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+            display: none;
+        }
+        
+        .overlay.active {
+            display: block;
+        }
+        
+        /* ===== CALL MODAL ===== */
+        .call-modal {
+            position: fixed;
+            bottom: -100%;
+            left: 0;
+            width: 100%;
+            background: white;
+            border-radius: 20px 20px 0 0;
+            z-index: 1001;
+            transition: var(--transition);
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .call-modal.active {
+            bottom: 0;
+        }
+        
+        .call-options {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin: 30px 0;
+        }
+        
+        .call-option {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--dark);
+            transition: var(--transition);
+        }
+        
+        .call-option:hover {
+            background: #f0f0f0;
+        }
+        
+        .call-number {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        .call-icon {
+            color: var(--success);
+            font-size: 1.5rem;
+        }
+        
+        /* ===== FOOTER (FIXED AT BOTTOM) ===== */
+        .mobile-footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 -2px 20px rgba(0,0,0,0.1);
+            padding: 15px;
+            z-index: 999;
+            border-top: 3px solid var(--primary);
+        }
+        
+        .footer-actions {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+        
+        .footer-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+            background: none;
+            border: none;
+            color: var(--dark);
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: var(--transition);
+            padding: 10px 5px;
+            border-radius: 10px;
+        }
+        
+        .footer-btn:hover {
+            background: #f5f5f5;
+        }
+        
+        .footer-btn i {
+            font-size: 1.3rem;
+        }
+        
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        @keyframes slideOut {
+            from { transform: translateX(0); opacity: 1; }
+            to { transform: translateX(100%); opacity: 0; }
+        }
+        
+        /* ===== DARK MODE SUPPORT ===== */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #121212;
+                color: #ffffff;
+            }
+            
+            .menu-item, .quick-btn, .kg-item {
+                background: #1e1e1e;
+                color: #ffffff;
+            }
+            
+            .menu-item-desc {
+                color: #b0b0b0;
+            }
+            
+            header, .mobile-footer {
+                background: #1e1e1e;
+                border-color: var(--primary);
+            }
+            
+            .cart-modal, .call-modal {
+                background: #1e1e1e;
+                color: #ffffff;
+            }
+            
+            .cart-header, .cart-total {
+                background: #2d2d2d;
+            }
+            
+            .category-tab {
+                background: #2d2d2d;
+                border-color: #444;
+                color: #ffffff;
+            }
+            
+            .category-tab.active {
+                background: var(--primary);
+                border-color: var(--primary);
+            }
+            
+            .call-option {
+                background: #2d2d2d;
+                color: #ffffff;
+            }
+            
+            .call-option:hover {
+                background: #3d3d3d;
+            }
+        }
+        
+        /* ===== SAFE AREA FOR NOTCH PHONES ===== */
+        @supports (padding: max(0px)) {
+            body, header, .mobile-footer {
+                padding-left: min(0vmin, env(safe-area-inset-left));
+                padding-right: min(0vmin, env(safe-area-inset-right));
+            }
+            
+            .main-content {
+                padding-top: max(80px, env(safe-area-inset-top));
+                padding-bottom: max(100px, env(safe-area-inset-bottom));
+            }
+        }
+        
+        /* ===== TOUCH-FRIENDLY SIZES ===== */
+        button, .add-to-cart, .category-tab, .quick-btn {
+            min-height: 44px;
+            min-width: 44px;
+        }
+        
+        /* ===== LOADING STATES ===== */
+        .loading {
+            opacity: 0.7;
+            pointer-events: none;
+        }
+        
+        /* ===== NOTIFICATION TOAST ===== */
+        .toast {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            background: var(--success);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            z-index: 9999;
+            animation: slideIn 0.3s ease;
+            max-width: 300px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .toast.error {
+            background: #ff4444;
+        }
+        
+        .toast.warning {
+            background: var(--warning);
+        }
+        
+        /* ===== RESPONSIVE ADJUSTMENTS ===== */
+        @media (min-width: 768px) {
+            .container {
+                max-width: 750px;
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .quick-actions {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .kg-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .cart-modal {
+                width: 400px;
+                left: 50%;
+                transform: translateX(-50%);
+                border-radius: 20px;
+                bottom: -100%;
+            }
+            
+            .cart-modal.active {
+                bottom: 50%;
+                transform: translate(-50%, 50%);
+            }
+            
+            .call-modal {
+                width: 400px;
+                left: 50%;
+                transform: translateX(-50%);
+                border-radius: 20px;
+                bottom: -100%;
+            }
+            
+            .call-modal.active {
+                bottom: 50%;
+                transform: translate(-50%, 50%);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            h2 {
+                font-size: 1.6rem;
+            }
+            
+            .quick-actions {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .kg-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .menu-item-img {
+                height: 160px;
+            }
+        }
+        
+        @media (max-width: 360px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .quick-actions {
+                grid-template-columns: 1fr;
+            }
+            
+            .kg-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-actions {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 10px;
+            }
+            
+            .footer-btn span {
+                font-size: 0.7rem;
+            }
+        }
+        
+        /* ===== SECTION IDs FOR SCROLLING ===== */
+        .menu-section {
+            scroll-margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="mobile-header">
+            <a href="#" class="logo" onclick="goToHome()">
+                <div class="logo-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <div class="logo-text">TARA<span>GRILL</span></div>
+            </a>
+            
+            <div class="header-actions">
+                <button class="phone-btn" id="phoneBtn" title="Telefono">
+                    <i class="fas fa-phone"></i>
+                </button>
+                <div style="position: relative;">
+                    <button class="cart-btn" id="cartBtn" title="Shporta">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Welcome Section (Home) -->
+            <section id="home" class="menu-section">
+                <div style="text-align: center; margin-bottom: 30px;">
+                    <h1>Mirë se vini në Tara Grill-Gjakovë</h1>
+                    <p style="color: #666; margin-bottom: 20px;">Shijoni gatimet tradicionale të cilësisë më të lartë</p>
+                    <div style="background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); color: white; padding: 20px; border-radius: 15px; margin-top: 20px;">
+                        <h3 style="color: white;">Oferta Speciale me KG</h3>
+                        <p>Porosit online produktet tona shtëpiake me KG!
+			 Qebapa;Qyfte pa dhe(djegës);Gjevrek;Plesakavicë;Suxhuk;Virshlle.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="quick-actions">
+                <button class="quick-btn" onclick="filterCategory('grill')">
+                    <i class="fas fa-hamburger"></i>
+                    <span>Grill</span>
+                </button>
+                <button class="quick-btn" onclick="filterCategory('pije')">
+                    <i class="fas fa-wine-glass-alt"></i>
+                    <span>Pije</span>
+                </button>
+                <button class="quick-btn" onclick="scrollToSection('kg-offers')">
+                    <i class="fas fa-percentage"></i>
+                    <span>Oferta KG</span>
+                </button>
+                <button class="quick-btn" onclick="openCallModal()">
+                    <i class="fas fa-phone-volume"></i>
+                    <span>Telefono</span>
+                </button>
+            </section>
+
+            <!-- Menu Categories -->
+            <div class="category-tabs" id="categoryTabs">
+                <!-- Categories will be loaded by JavaScript -->
+            </div>
+
+            <!-- Menu Items -->
+            <section id="menu" class="menu-section">
+                <h2>Menyja Jonë</h2>
+                <div class="menu-items" id="menuItems">
+                    <!-- Menu items will be loaded by JavaScript -->
+                </div>
+            </section>
+
+            <!-- KG Offers -->
+            <section class="kg-offers" id="kg-offers">
+                <h2>Oferta Speciale me KG</h2>
+                <p style="text-align: center; margin-bottom: 20px;">Blerje me kilogram për çmime më të volitshme!</p>
+                
+                <div class="kg-grid">
+                    <div class="kg-item">
+                        <i class="fas fa-drumstick-bite"></i>
+                        <h3>Qebapa me KG</h3>
+                    </div>
+                    <div class="kg-item">
+                        <i class="fas fa-hamburger"></i>
+                        <h3>Qyfte me KG</h3>
+                    </div>
+                    <div class="kg-item">
+                        <i class="fas fa-bacon"></i>
+                        <h3>File me KG</h3>
+                    </div>
+                    <div class="kg-item">
+                        <i class="fas fa-bread-slice"></i>
+                        <h3>Gjevrek me KG</h3>
+                    </div>
+                    <div class="kg-item">
+                        <i class="fas fa-cheese"></i>
+                        <h3>Pleskavica me KG</h3>
+                    </div>
+                    <div class="kg-item">
+                        <i class="fas fa-fire"></i>
+                        <h3>Qyfte të Djegës</h3>
+                    </div>
+                    <div class="kg-item">
+                        <i class="fas fa-pepper-hot"></i>
+                        <h3>Virshllë me KG</h3>
+                    </div>
+                    <div class="kg-item">
+                        <i class="fas fa-sausage"></i>
+                        <h3>Suxhuk me KG</h3>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 25px;">
+                    <button class="add-to-cart" onclick="openCallModal()" style="margin: 0 auto; padding: 12px 25px;">
+                        <i class="fas fa-phone"></i> POROSIT ME KG
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h3>Shporta Juaj</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be loaded by JavaScript -->
+        </div>
+        <div class="cart-total">
+            <span>Totali:</span>
+            <span id="cartTotal">0.00€</span>
+        </div>
+        <div class="cart-actions">
+            <button class="cart-action-btn checkout-btn" id="checkoutBtn">
+                <i class="fas fa-check"></i> Konfirmo Porosinë
+            </button>
+            <button class="cart-action-btn clear-btn" id="clearCartBtn">
+                <i class="fas fa-trash"></i> Pastro Shportën
+            </button>
+        </div>
+    </div>
+
+    <!-- Call Modal -->
+    <div class="call-modal" id="callModal">
+        <h3>Zgjidhni një numër për të telefonuar</h3>
+        <div class="call-options">
+            <a href="tel:+38344133737" class="call-option">
+                <span class="call-number">+383 44-133-737</span>
+                <i class="fas fa-phone call-icon"></i>
+            </a>
+            <a href="tel:+38344858602" class="call-option">
+                <span class="call-number">+383 44-858-602</span>
+                <i class="fas fa-phone call-icon"></i>
+            </a>
+        </div>
+        <button class="cart-action-btn clear-btn" onclick="closeCallModal()">
+            <i class="fas fa-times"></i> Mbyll
+        </button>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer class="mobile-footer">
+        <div class="footer-actions">
+            <button class="footer-btn" onclick="scrollToSection('home')">
+                <i class="fas fa-home"></i>
+                <span>Kreu</span>
+            </button>
+            <button class="footer-btn" onclick="scrollToSection('menu')">
+                <i class="fas fa-utensils"></i>
+                <span>Menu</span>
+            </button>
+            <button class="footer-btn" onclick="openCallModal()">
+                <i class="fas fa-headset"></i>
+                <span>Telefono</span>
+            </button>
+        </div>
+    </footer>
+
+    <script>
+        // ========== MENU DATA ==========
+        const menuData = {
+            categories: [
+                { id: 'grill', name: '🍖 Grill', icon: 'fa-hamburger' },
+                { id: 'pije', name: '🥤 Pije', icon: 'fa-wine-glass-alt' },
+                { id: 'shtesat', name: '🥗 Shtesat', icon: 'fa-salad' }
+            ],
+            items: [
+                // GRILL ITEMS
+                {
+                    id: 1,
+                    name: "Qebapa - copa",
+                    description: "Qebapa tradicionale të pjekura në skarë",
+                    price: 0.50,
+                    category: 'grill',
+                    image: "https://aljeta.com/wp-content/uploads/2024/05/Qofte-De-albanese-gehaktbal.jpg",
+                    weight: "copa"
+                },
+                {
+                    id: 2,
+                    name: "Qyfte - copa",
+                    description: "Qyfte të freskëta me mish të përzgjedhur",
+                    price: 0.50,
+                    category: 'grill',
+                    image: "https://mediterraneanlatinloveaffair.com/wp-content/uploads/2021/02/Mint-meatballs-salad.jpg",
+                    weight: "copa"
+                },
+                {
+                    id: 3,
+                    name: "Qyfte Djegëst",
+                    description: "Qyfte të veçanta të pjekura në zjarr të lartë",
+                    price: 1.00,
+                    category: 'grill',
+                    image: "https://i0.wp.com/blog.onevasco.com/wp-content/uploads/Qofte_shqiptare.jpg?resize=640%2C427&ssl=1",
+                    weight: "copa"
+                },
+                {
+                    id: 4,
+                    name: "Mish Viçi - 1/2 porcion",
+                    description: "Mish viçi i cilësisë së lartë",
+                    price: 3.00,
+                    category: 'grill',
+                    image: "https://i.pinimg.com/originals/19/2c/5d/192c5d2e9ecbeff68a5eb05cbf8ad9a6.jpg",
+                    weight: "1/2 porcion"
+                },
+                {
+                    id: 5,
+                    name: "Mish i Bardhë - 1/2 porcion",
+                    description: "Mish i bardhë i pjekur në skarë",
+                    price: 3.00,
+                    category: 'grill',
+                    image: "https://dontchangemuch.ca/wp-content/uploads/2021/03/High-protein-chicken600x338-1-480x270.jpg",
+                    weight: "1/2 porcion"
+                },
+                {
+                    id: 6,
+                    name: "File",
+                    description: "File të cilësisë së lartë, të pjekura në skarë",
+                    price: 3.00,
+                    category: 'grill',
+                    image: "https://i.ibb.co/XrZv0sVj/113b1e99-eaa2-4c76-899c-189439a174f9.jpg",
+                    weight: "porcion"
+                },
+                {
+                    id: 7,
+                    name: "Gjevrek",
+                    description: "Gjevrek i bërë në shtëpi",
+                    price: 3.00,
+                    category: 'grill',
+                    image: "https://thumbs.dreamstime.com/z/qofte-ferguara-meatballs-one-albania-s-national-dishes-as-well-part-middle-eastern-cuisine-208210007.jpg",
+                    weight: "porcion"
+                },
+                {
+                    id: 8,
+                    name: "Virshlle",
+                    description: "Virshlle e bërë në shtëpi, me shije tradicionale",
+                    price: 1.00,
+                    category: 'grill',
+                    image: "https://tse3.mm.bing.net/th/id/OIP.krJLlY0FB7YY7-nZIdE23AHaFj?rs=1&pid=ImgDetMain&o=7&rm=3",
+                    weight: "copa"
+                },
+                {
+                    id: 9,
+                    name: "Suxhuk - 1/2 porcion",
+                    description: "Suxhuk tradicional i bërë në shtëpi",
+                    price: 3.00,
+                    category: 'grill',
+                    image: "https://i.etsystatic.com/21578185/r/il/2861e1/3365482758/il_340x270.3365482758_oiih.jpg",
+                    weight: "1/2 porcion"
+                },
+                {
+                    id: 10,
+                    name: "Mushkni - 1/2 porcion",
+                    description: "Mushkni i pjekur në skarë, me erëza",
+                    price: 3.00,
+                    category: 'grill',
+                    image: "https://www.llapi.info/wp-content/uploads/2020/03/hhlkj-780x439-1.jpg",
+                    weight: "1/2 porcion"
+                },
+                {
+                    id: 11,
+                    name: "Kofshe Pule - 1/2 porcion",
+                    description: "Kofshe pule të marinuara dhe të pjekura në skarë",
+                    price: 3.00,
+                    category: 'grill',
+                    image: "https://i0.wp.com/trilliumlivingllc.com/wp-content/uploads/2018/05/Wings-2-C.jpg?w=336&ssl=1",
+                    weight: "1/2 porcion"
+                },
+                {
+                    id: 12,
+                    name: "Pleskavicë e Madhe",
+                    description: "Pleskavicë e madhe, e mbushur me djathë dhe perime",
+                    price: 5.00,
+                    category: 'grill',
+                    image: "https://glossy.espreso.co.rs/data/images/2023/02/24/10/356325_pljesaviceshutterstock-1531904822_ff.jpg?ver=1677230859",
+                    weight: "porcion"
+                },
+                // PIJE
+                {
+                    id: 14,
+                    name: "Coca Cola, Shwepees, Sprite, Fanta",
+                    description: "Pije e freskët, 0.33L",
+                    price: 1.50,
+                    category: 'pije',
+                    image: "https://c7.alamy.com/compfr/2bjpb1h/kiev-ukraine-18-septembre-2017-boites-de-coca-cola-schweppes-sprite-et-fanta-sur-fond-blanc-2bjpb1h.jpg",
+                    weight: "0.33L"
+                },                               
+                // SHTESAT
+                {
+                    id: 19,
+                    name: "Sallatë",
+                    description: "Sallatë e përzier me domate, tranguj, qepë",
+                    price: 1.50,
+                    category: 'shtesat',
+                    image: "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    weight: "porcion"
+                },
+
+                ]
+        };
+
+        // ========== APP STATE ==========
+        let cart = JSON.parse(localStorage.getItem('taraGrillCart')) || [];
+        let currentCategory = 'all';
+        let tableNumber = localStorage.getItem('tableNumber') || '';
+
+        // ========== DOM ELEMENTS ==========
+        const categoryTabs = document.getElementById('categoryTabs');
+        const menuItems = document.getElementById('menuItems');
+        const cartBtn = document.getElementById('cartBtn');
+        const cartModal = document.getElementById('cartModal');
+        const closeCart = document.getElementById('closeCart');
+        const cartItems = document.getElementById('cartItems');
+        const cartTotal = document.getElementById('cartTotal');
+        const checkoutBtn = document.getElementById('checkoutBtn');
+        const clearCartBtn = document.getElementById('clearCartBtn');
+        const overlay = document.getElementById('overlay');
+        const phoneBtn = document.getElementById('phoneBtn');
+        const callModal = document.getElementById('callModal');
+        const cartCount = document.querySelector('.cart-count');
+
+        // ========== INITIALIZE ==========
+        document.addEventListener('DOMContentLoaded', () => {
+            // Check for table number in URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const table = urlParams.get('table');
+            
+            if (table) {
+                tableNumber = table;
+                localStorage.setItem('tableNumber', table);
+            }
+            
+            // Initialize UI
+            renderCategories();
+            renderMenuItems();
+            updateCart();
+            
+            // Add event listeners
+            setupEventListeners();
+        });
+
+        // ========== FUNCTIONS ==========
+        function renderCategories() {
+            categoryTabs.innerHTML = '';
+            
+            // Add "All" category
+            const allTab = document.createElement('button');
+            allTab.className = `category-tab ${currentCategory === 'all' ? 'active' : ''}`;
+            allTab.innerHTML = '🏠 Të Gjitha';
+            allTab.onclick = () => {
+                currentCategory = 'all';
+                renderCategories();
+                renderMenuItems();
+            };
+            categoryTabs.appendChild(allTab);
+            
+            // Add other categories
+            menuData.categories.forEach(cat => {
+                const tab = document.createElement('button');
+                tab.className = `category-tab ${currentCategory === cat.id ? 'active' : ''}`;
+                tab.innerHTML = `${cat.icon ? `<i class="fas ${cat.icon}"></i> ` : ''}${cat.name}`;
+                tab.onclick = () => {
+                    currentCategory = cat.id;
+                    renderCategories();
+                    renderMenuItems();
+                };
+                categoryTabs.appendChild(tab);
+            });
+        }
+
+        function renderMenuItems() {
+            menuItems.innerHTML = '';
+            
+            const filteredItems = currentCategory === 'all' 
+                ? menuData.items 
+                : menuData.items.filter(item => item.category === currentCategory);
+            
+            if (filteredItems.length === 0) {
+                menuItems.innerHTML = `
+                    <div style="text-align: center; padding: 40px 20px; color: #666;">
+                        <i class="fas fa-utensils" style="font-size: 3rem; margin-bottom: 20px;"></i>
+                        <p>Asnjë produkt në këtë kategori</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            filteredItems.forEach(item => {
+                const menuItem = document.createElement('div');
+                menuItem.className = 'menu-item';
+                menuItem.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <div class="menu-item-title">${item.name}</div>
+                            <div class="menu-item-price">${item.price.toFixed(2)}€</div>
+                        </div>
+                        <p class="menu-item-desc">${item.description}</p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-weight">${item.weight}</div>
+                            <button class="add-to-cart" onclick="addToCart(${item.id})">
+                                <i class="fas fa-cart-plus"></i> Shto
+                            </button>
+                        </div>
+                    </div>
+                `;
+                menuItems.appendChild(menuItem);
+            });
+        }
+
+        function addToCart(id) {
+            const item = menuData.items.find(item => item.id === id);
+            if (!item) return;
+            
+            const existingItem = cart.find(cartItem => cartItem.id === id);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    ...item,
+                    quantity: 1
+                });
+            }
+            
+            updateCart();
+            showToast(`${item.name} u shtua në shportë!`);
+            
+            // Add vibration feedback on mobile
+            if (navigator.vibrate) {
+                navigator.vibrate(50);
+            }
+        }
+
+        function updateCart() {
+            // Save to localStorage
+            localStorage.setItem('taraGrillCart', JSON.stringify(cart));
+            
+            // Update cart count
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+            
+            // Update cart items
+            cartItems.innerHTML = '';
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = `
+                    <div style="text-align: center; padding: 40px 20px; color: #666;">
+                        <i class="fas fa-shopping-cart" style="font-size: 3rem; margin-bottom: 20px;"></i>
+                        <p>Shporta juaj është e zbrazët</p>
+                    </div>
+                `;
+                cartTotal.textContent = '0.00€';
+                return;
+            }
+            
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                
+                const cartItem = document.createElement('div');
+                cartItem.className = 'cart-item';
+                cartItem.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}" class="cart-item-img">
+                    <div class="cart-item-details">
+                        <div class="cart-item-title">${item.name}</div>
+                        <div class="cart-item-price">${(item.price * item.quantity).toFixed(2)}€</div>
+                    </div>
+                    <div class="cart-item-actions">
+                        <div class="quantity-control">
+                            <button class="quantity-btn" onclick="updateQuantity(${item.id}, -1)">-</button>
+                            <span style="min-width: 30px; text-align: center;">${item.quantity}</span>
+                            <button class="quantity-btn" onclick="updateQuantity(${item.id}, 1)">+</button>
+                        </div>
+                        <button class="remove-item" onclick="removeFromCart(${item.id})">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+                cartItems.appendChild(cartItem);
+            });
+            
+            // Update total
+            cartTotal.textContent = `${total.toFixed(2)}€`;
+        }
+
+        function updateQuantity(id, change) {
+            const item = cart.find(item => item.id === id);
+            if (!item) return;
+            
+            item.quantity += change;
+            
+            if (item.quantity <= 0) {
+                cart = cart.filter(item => item.id !== id);
+            }
+            
+            updateCart();
+        }
+
+        function removeFromCart(id) {
+            const item = cart.find(item => item.id === id);
+            cart = cart.filter(item => item.id !== id);
+            updateCart();
+            if (item) {
+                showToast(`${item.name} u hoq nga shporta!`, 'warning');
+            }
+        }
+
+        function clearCart() {
+            if (cart.length === 0) return;
+            
+            if (confirm('Jeni të sigurt që doni të pastroni shportën?')) {
+                cart = [];
+                updateCart();
+                closeCartModal();
+                showToast('Shporta u pastrua!', 'warning');
+            }
+        }
+
+        function checkout() {
+            if (cart.length === 0) {
+                showToast('Shporta juaj është e zbrazët!', 'error');
+                return;
+            }
+            
+            let message = `POROSI NGA TAVOLINA ${tableNumber || 'E PANJOHUR'}:\n\n`;
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                message += `${item.name} x${item.quantity} = ${itemTotal.toFixed(2)}€\n`;
+            });
+            
+            message += `\nTOTALI: ${total.toFixed(2)}€\n`;
+            message += `\nFaleminderit!`;
+            
+            // Send via WhatsApp
+            const phoneNumber = '+38344133737';
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            
+            // Open WhatsApp
+            window.open(whatsappUrl, '_blank');
+            
+            // Clear cart after order
+            cart = [];
+            updateCart();
+            closeCartModal();
+            
+            showToast('Porosia u dërgua me sukses!');
+        }
+
+        function openCartModal() {
+            cartModal.classList.add('active');
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCartModal() {
+            cartModal.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function openCallModal() {
+            callModal.classList.add('active');
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCallModal() {
+            callModal.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function filterCategory(category) {
+            currentCategory = category;
+            renderCategories();
+            renderMenuItems();
+            scrollToSection('menu');
+        }
+
+        function goToHome() {
+            event.preventDefault();
+            currentCategory = 'all';
+            renderCategories();
+            renderMenuItems();
+            scrollToSection('home');
+        }
+
+        function showToast(message, type = 'success') {
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            toast.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
+                ${message}
+            `;
+            
+            document.body.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.style.animation = 'slideOut 0.3s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        function setupEventListeners() {
+            // Cart
+            cartBtn.addEventListener('click', openCartModal);
+            closeCart.addEventListener('click', closeCartModal);
+            overlay.addEventListener('click', () => {
+                closeCartModal();
+                closeCallModal();
+            });
+            checkoutBtn.addEventListener('click', checkout);
+            clearCartBtn.addEventListener('click', clearCart);
+            
+            // Phone
+            phoneBtn.addEventListener('click', openCallModal);
+            
+            // Close modals with Escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeCartModal();
+                    closeCallModal();
+                }
+            });
+            
+            // Prevent pull-to-refresh on mobile
+            document.addEventListener('touchmove', (e) => {
+                if (e.scale !== 1) {
+                    e.preventDefault();
+                }
+            }, { passive: false });
+            
+            // Handle back button on mobile
+            window.addEventListener('popstate', () => {
+                closeCartModal();
+                closeCallModal();
+            });
+        }
+
+        // ========== SERVICE WORKER FOR PWA (Optional) ==========
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch(error => {
+                    console.log('ServiceWorker registration failed:', error);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
